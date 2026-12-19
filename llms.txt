@@ -1,0 +1,23 @@
+# Knotbrim
+
+> Knotbrim (App Store name "Knotbrim: Magic Hat Arcade", subtitle "Catch, tie knots, take a bow") is an arcade game for iPhone, coming soon to the App Store. Steer a white glove down a magician's bottomless top hat, tie matching props into knots on the way up, then tap each piece as the haul bursts into the air. No ads, no tracking, no account, plays offline.
+
+Knotbrim is not on the App Store yet; there is no store page or download link.
+
+## Pages
+
+- [Home](https://nguyenvanlamm.github.io/knotbrim-site/): what the game is, how a show works, what it costs, FAQ
+- [Support](https://nguyenvanlamm.github.io/knotbrim-site/support.html): contact, how to play, purchases and restoring, progress
+- [Privacy Policy](https://nguyenvanlamm.github.io/knotbrim-site/privacy.html): nothing is collected; progress stays on the device
+
+## Facts
+
+- Platform: iPhone, iOS 15 or later. Status: coming soon to the App Store. Language: English.
+- A show has three acts and runs 30 to 90 seconds. Reach: drag to steer the hand down the hat's lining; Snake Cans bop it back; the first prop touched turns it for home, or tap Pull to turn back early. Pull: on the way up the glove catches every prop it brushes, and two matching pieces side by side tie into one bigger piece, freeing a pocket. Bow: the haul bursts out of the hat; tap each piece before it falls, and catching all of them is a Clean Bow worth 20% more tips.
+- Content: 36 tricks, each asking for one haul. After the last trick, an endless Open Stage with a fresh layout each show; the best show is kept.
+- Upgrades: tips earned by playing buy a longer Sleeve, more Pockets and a better Flourish.
+- Prices: the game is free. Two optional in-app purchases: the Lucky Trunk ($1.99, adds 5 Lucky Charms and 5 Drumrolls; can be bought again) and Gilded Gloves ($3.99, bought once, double tips on every show). No subscriptions, timers or energy. Every trick can be cleared without paying.
+- Privacy: no ads, no ad networks, no analytics, no crash reporting, no tracking, no account. Progress stays on the device and is not synced.
+- Connection: plays offline.
+- Accessibility: follows the silent switch; every sound has a word on the stage and a haptic tap.
+- Contact: lamnv260398@gmail.com
